@@ -13,7 +13,7 @@
     "preview:widget": "pnpm run preview --filter widget",
     "lint:web": "pnpm run lint --filter web",
     "lint:widget": "pnpm run lint --filter widget",
-    "clear-analytics": "cd apps/widget && node scripts/clear-analytics.cjs"
+    "clear-analytics": "cd apps/widget"
   },
   "engines": {
     "node": ">=18.18.0"
